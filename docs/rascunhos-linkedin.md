@@ -10,7 +10,7 @@ Revisei cabeçalhos SMTP, resultados SPF/DKIM/DMARC, conteúdo HTML e a estrutur
 
 O exercício reforçou a importância de separar os indicadores observados das hipóteses e de preservar a amostra original enquanto se publica somente um relatório sanitizado.
 
-Relatório: [inserir link do relatório sanitizado]
+Relatório: https://github.com/eu-vinicosta/infosec-portfolio/blob/main/01-phishing-analysis/relatorio-phishing-detran.md
 
 #SegurançaDaInformação #Phishing #BlueTeam #AnáliseDeAmeaças
 
@@ -22,7 +22,7 @@ Os exercícios cobriram descoberta de usuário e rede, falhas locais de autentic
 
 Alguns pontos importantes: as falhas de autenticação foram locais via loopback; as 20 portas da varredura ficaram `filtered` e nenhuma porta aberta foi identificada; o alerta do PowerShell veio da regra nativa Wazuh 92057. Nenhum desses resultados, isoladamente, prova comprometimento.
 
-Documentação: [inserir link do projeto SOC Home Lab]
+Documentação: https://github.com/eu-vinicosta/infosec-portfolio/blob/main/02-soc-home-lab/README.md
 
 #SOC #BlueTeam #Wazuh #Sysmon #MITREATTACK #HomeLab
 
